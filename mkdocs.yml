@@ -1,0 +1,15 @@
+site_name: Backstage TechDocs Example
+repo_name: backstage-techdoc-test
+repo_url: https://github.com/wanglew/backstage-techdoc-test
+docs_dir: docs
+theme:
+  name: material
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Architecture: architecture.md
+  - FAQ: faq.md

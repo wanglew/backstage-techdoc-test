@@ -1,0 +1,4 @@
+# Python / generated
+__pycache__/
+site/
+.DS_Store

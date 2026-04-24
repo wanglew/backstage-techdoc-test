@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: backstage-techdoc-test
+  description: Backstage TechDocs 示例文档仓库
+  annotations:
+    backstage.io/techdocs-ref: url:https://github.com/wanglew/backstage-techdoc-test
+    backstage.io/techdocs-source: url:https://github.com/wanglew/backstage-techdoc-test
+  tags:
+    - techdocs
+spec:
+  type: service
+  lifecycle: experimental
+  owner: team@example.com
+  system: backstage
